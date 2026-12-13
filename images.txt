@@ -1,2 +1,2 @@
-akiralereal/iptv:5.10.0
-ponphil/litepan:v0.5.8-beta
+akiralereal/iptv:5.15.0
+ponphil/litepan:v1.0.0
